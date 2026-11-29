@@ -1,6 +1,6 @@
 // ===== Instellingen =====
 // URL van het Apps Script (web-app, eindigt op /exec). Leeg = alleen opslag op dit apparaat (testmodus).
-const DATA_ENDPOINT_URL = "";
+const DATA_ENDPOINT_URL = "https://script.google.com/macros/s/AKfycbxgJkNOJC6Y3sOo8nEy5wdf-NCDowQw0l5HSCh9AX_7MA65MAY5JdkzpI47U47FMmFj/exec";
 const KLASSEN = ['Econ1','Econ2'];           // klassen waaruit leerlingen kiezen
 const KEY = 'eco4m-v1';                  // opslagsleutel op het apparaat
 const VERSIE = '2.1';

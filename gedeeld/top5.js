@@ -1,5 +1,5 @@
 // ===== Top 5 examenonderwerpen =====
-// De vijf eindtermen die op de centrale examens 2018-2026 de meeste punten opleveren (samen meer dan de helft).
+// De vijf eindtermen die op de centrale examens van deze site (SITE.examens) de meeste punten opleveren (samen meer dan de helft).
 // De volgorde en het aandeel worden uit de examenvragen zelf berekend, zodat het klopt als er examens bijkomen.
 const TOP5_N = 5;
 let _top5 = null;
@@ -60,7 +60,7 @@ function top5Inhoud(terug){
       <span style="flex:1"><b>${esc(EINDTERMEN[x.e].t)}</b>
        <span class="t5balk" title="${x.pct}% van de examenpunten"><i style="width:${Math.min(100,x.pct*4)}%"></i></span>
        <small>${x.pct}% van de examenpunten · jouw score: ${s==null?'nog niet genoeg geoefend':s+' van 100'} · tik voor 10 vragen</small></span><span class="zacht">›</span></button>` };
-  return `<div class="kaart" style="margin-bottom:10px"><p style="margin:0">Deze vijf onderwerpen leveren samen <b>${top5Totaal()}% van alle punten</b> op de eindexamens economie (2018-2026). Wie deze goed beheerst, heeft al meer dan de helft van het examen binnen.</p>
+  return `<div class="kaart" style="margin-bottom:10px"><p style="margin:0">Deze vijf onderwerpen leveren samen <b>${top5Totaal()}% van alle punten</b> op ${esc(SITE.examens)}. Wie deze goed beheerst, heeft al meer dan de helft van het examen binnen.</p>
     <div class="voet" style="justify-content:flex-start;margin:12px 0 0"><button class="knop" onclick="top5Terug=${tg};startTop5Mix()">🔥 Top 5 mix · 15 vragen</button></div>
     <p class="zacht" style="font-size:14px;margin:8px 0 0">In de mix komen onderwerpen met meer examenpunten vaker terug, en ook de onderwerpen waar jij nog zwak in bent. De helft zijn echte examenvragen.</p></div>
    <div class="kaart">${t.map(rij).join('')}</div>`;
